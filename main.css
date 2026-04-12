@@ -358,6 +358,7 @@ body {
   align-items: center;
   gap: 35px;
   overflow-x: scroll;
+  margin-bottom: 70px;
 }
 
 .services-list-top {
@@ -446,6 +447,94 @@ body {
   background-color: white;
 }
 
+.technology {
+  background-image: url(./image-dantal/tecnology-bg.png);
+  background-repeat: no-repeat;
+}
+
+.tech-wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.tech-top {
+  max-width: 540px;
+  background-image: url(./image-dantal/D_P.png);
+  background-size: 275px;
+  background-position: top;
+  background-repeat: no-repeat;
+}
+
+.tech-title {
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 100%;
+  color: #272727;
+  margin-bottom: 12px;
+}
+
+.tech-text {
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 25px;
+}
+
+.tech-left {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+
+.expert-img {
+  margin-right: 31px;
+  margin-bottom: 38px;
+}
+
+.modern-img {
+  margin-right: 31px;
+  margin-bottom: 64px;
+}
+
+.location-img {
+  margin-right: 44px;
+}
+
+.technology {
+  background-image: url(./image-dantal/tecnology-bg.png);
+  background-size: 520px;
+  background-repeat: no-repeat;
+}
+
+
+.tech-bottom-title {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+}
+
+.tech-bottom-text {
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 20px;
+  color: #4D4D4D;
+  margin-bottom: 20px;
+}
+
+.tech-location-text {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  margin-top: 40px;
+}
+
+.tech-bottom {
+  max-width: 550px;
+  display: flex;
+  flex-direction: row;
+  margin-top: 30px;
+}
 
 @media (max-width: 1024px) {
   .header-top {
@@ -465,11 +554,70 @@ body {
     display: block;
   }
 
+  .technology {
+    background-image: url(./image-dantal/tecnology-bg.png);
+    background-size: 500px;
+    background-position: top 50px left 0px;
+  }
+
 
   .header-social-media {
     padding: 0;
   }
 
+
+  .tech-title {
+    font-size: 32px;
+
+  }
+
+  .tech-text {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .tech-title {
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 100%;
+    color: #272727;
+    margin-bottom: 12px;
+  }
+
+  .tech-text {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 25px;
+  }
+
+  .tech-top {
+    max-width: 450px;
+  }
+
+  .modern-img {
+    margin-right: 31px;
+    margin-bottom: 56px;
+  }
+
+  .tech-bottom {
+    max-width: 450px;
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+  }
+
+  .tech-bottom-title {
+    margin-top: 0px;
+
+  }
+
+  .tech-bottom-text {
+    margin-bottom: 10px;
+  }
+
+  .tech-location-text {
+    margin-top: 10px;
+  }
 }
 
 @media (max-width: 768px) {
@@ -550,7 +698,8 @@ body {
   .services-small-box {
     display: none;
   }
-  .services-top{
+
+  .services-top {
     width: 100%;
   }
 
@@ -566,11 +715,34 @@ body {
     align-items: center;
   }
 
-  .appointment-input{
+  .appointment-input {
     width: 723px;
   }
-  .appointment-btn{
+
+  .appointment-btn {
     width: 723px;
+  }
+
+  .technology {
+    background-image: url(./image-dantal/tecnology-bg.png);
+    background-size: 768px height 500px;
+    background-position: center top;
+  }
+
+  .tech-top {
+    max-width: 500px;
+    margin-top: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .tech-bottom {
+    max-width: 700px;
+  }
+
+  .tech-bottom-text{
+    margin-bottom: 50px;
   }
 }
 
@@ -590,10 +762,25 @@ body {
   }
 
 
-  .appointment-input{
+  .appointment-input {
     width: 100%;
   }
-  .appointment-btn{
+
+  .appointment-btn {
     width: 100%;
   }
+}
+
+@media (max-width: 425px) {
+
+.expert-img {
+  margin-right: 31px;
+  margin-bottom: 100px;
+}
+
+.modern-img {
+  margin-right: 31px;
+  margin-bottom: 120px;
+}
+
 }
