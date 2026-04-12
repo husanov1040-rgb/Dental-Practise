@@ -6,15 +6,21 @@
 
 body {
   font-family: "Roboto";
+  overflow-x: hidden;
 }
 
 .container {
   max-width: 1140px;
-  margin: 0 auto;
   margin-left: auto;
   margin-right: auto;
   padding-left: 25px;
   padding-right: 25px;
+}
+
+.header {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 60px;
 }
 
 .header-top {
@@ -79,13 +85,14 @@ body {
 }
 
 .header-bottom {
-  max-width: 1110px;
+  width: 1140px;
   display: flex;
   justify-content: space-between;
   align-items: start;
-  position: relative;
-  top: 28px;
-  right: 0;
+  position: absolute;
+  top: 88px;
+  left: 50%;
+  transform: translateX(-50%);
   padding-top: 20px;
 
   background-color: #0055B8;
@@ -238,10 +245,10 @@ body {
   top: -106px;
 }
 
+
 .services-small-box {
   margin: 0;
   max-width: 300px;
-  max-height: 300px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -252,7 +259,6 @@ body {
 
 .services-small-box1 {
   max-width: 300px;
-  max-height: 300px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -334,7 +340,7 @@ body {
   height: 35px;
 }
 
-.services-list-top{
+.services-list-top {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -342,6 +348,8 @@ body {
   background-size: 275px;
   background-position: top;
   background-repeat: no-repeat;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .services-list-bottom {
@@ -349,13 +357,14 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 35px;
+  overflow-x: scroll;
 }
 
-.services-list-top{
+.services-list-top {
   margin-bottom: 45px;
 }
 
-.list-title{
+.list-title {
   font-weight: 500;
   font-size: 42px;
   line-height: 100%;
@@ -363,12 +372,12 @@ body {
   margin-bottom: 30px;
 }
 
-.list-text{
-font-weight: 300;
-font-size: 18px;
-line-height: 25px;
-text-align: center;
-color: #4D4D4D;
+.list-text {
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  color: #4D4D4D;
 }
 
 .services-box {
@@ -426,7 +435,7 @@ color: #4D4D4D;
 
 }
 
-.services-btn{
+.services-btn {
   font-family: "Roboto";
   font-style: 23px;
   width: 42px;
@@ -437,19 +446,19 @@ color: #4D4D4D;
   background-color: white;
 }
 
+
 @media (max-width: 1024px) {
   .header-top {
     display: none;
   }
 
   .header-bottom {
-    width: 1024px;
+    width: 100%;
+    transform: translateX(0);
     position: static;
     align-items: center;
     border-radius: 0;
     padding: 20px;
-    margin-left: -25px;
-    margin-right: -25px;
   }
 
   .header-resp {
@@ -464,17 +473,13 @@ color: #4D4D4D;
 }
 
 @media (max-width: 768px) {
-  .header-bottom {
-    width: 100%;
-    position: static;
-    align-items: center;
-    border-radius: 0;
-    margin-left: -25px;
-    margin-right: -70px;
-  }
 
   .header-resp {
     display: block;
+  }
+
+  .header {
+    padding-bottom: 0;
   }
 
   .header-list {
@@ -489,9 +494,19 @@ color: #4D4D4D;
     display: block;
   }
 
-  .hero-wrapper {
-    max-width: 400px;
+  .hero {
+    width: 100%;
+    background-image: none;
+    margin-left: -25px;
+    padding-top: 0;
   }
+
+  .hero-wrapper {
+    max-width: 768px;
+    flex-direction: column-reverse;
+
+  }
+
 
   .hero-text {
     font-size: 16px;
@@ -504,11 +519,17 @@ color: #4D4D4D;
   }
 
   .hero-btn {
-    width: 200px;
-    height: 50px;
-    font-size: 16px;
-    line-height: 100%;
-    margin-top: 40px;
+    display: none;
+  }
+
+  .hero-bottom {
+    width: 100%;
+    height: 700px;
+    background-image: url(./image-dantal/bg.png);
+    background-position: top right -315px;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: end;
   }
 
   .hero-btn-small {
@@ -519,5 +540,60 @@ color: #4D4D4D;
   .hero-btn-big {
     width: 50px;
     height: 50px;
+  }
+
+
+  .services-small-box1 {
+    display: none;
+  }
+
+  .services-small-box {
+    display: none;
+  }
+  .services-top{
+    width: 100%;
+  }
+
+
+
+  .appointment {
+    display: none;
+    max-width: 768px;
+    padding: 20px;
+    margin-left: -23px;
+    margin-right: -25px;
+    border-radius: 0px;
+    align-items: center;
+  }
+
+  .appointment-input{
+    width: 723px;
+  }
+  .appointment-btn{
+    width: 723px;
+  }
+}
+
+@media (max-width: 580px) {
+  .header-bottom {
+    width: 100%;
+    transform: translateX(0);
+    position: static;
+    align-items: center;
+    border-radius: 0;
+    padding: 20px;
+  }
+
+  .hero-bottom {
+    max-width: 580px;
+
+  }
+
+
+  .appointment-input{
+    width: 100%;
+  }
+  .appointment-btn{
+    width: 100%;
   }
 }
